@@ -31,6 +31,12 @@
 
 Подробнее — в [`docs/architecture.md`](docs/architecture.md).
 
+## Проверка файлов
+
+`bash -n` проверяет оба shell-сценария, `perl -c` — фильтр, `plutil -lint` — все три plist. Это статические проверки; сбор телеметрии и подключение к Graylog при них не выполняются.
+
+![Проверка shell, Perl и plist](docs/screenshots/syntax-check.png)
+
 ## Расписание по хостам (сдвиг минут)
 
 Чтобы несколько Mac'ов не долбили Graylog одновременно, минуты запуска
