@@ -13,14 +13,7 @@
 
 ## Схема
 
-```text
-┌──────────────────┐   JSON Lines      ┌───────────────┐
-│ bz_triage        │ ──────────────>   │   Graylog     │
-│ + bzt-filter.pl  │  Raw TCP :<порт>  │  Raw/Plaintext│
-│ + nc             │                   │  + JSON       │
-└──────────────────┘                   │  Extractor    │
-                                       └───────────────┘
-```
+![Схема потока bz-triage → Graylog](diagram/architecture.png)
 
 ## Почему три агента, а не один
 
